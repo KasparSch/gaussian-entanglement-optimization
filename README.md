@@ -1,5 +1,7 @@
 # Optimal entanglement protocols for continuously measured oscillators
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25497915.svg)](https://doi.org/10.5281/zenodo.25497915)
+
 Code and data for the paper *Optimal nonequilibrium state preparation for
 bipartite Gaussian entanglement* by Kaspar Schmerling, Klemens Winkler, Uroš Delić,
 Andreas Kugi and Andreas Deutschmann-Olek (TU Wien and University of Vienna).
@@ -199,9 +201,17 @@ assert not solution.check()     # consistency checks: orbit closure, witness vs.
 
 ## Citation and licence
 
-If you use this code or data, please cite the paper. Please also cite this archive,
-whose DOI is on Zenodo; the badge will be added at the first release.
-`CITATION.cff` has the metadata ("Cite this repository" on GitHub).
+If you use this code or data, please cite the paper and this archive:
+
+> K. Schmerling, K. Winkler, U. Delić, A. Kugi, and A. Deutschmann-Olek,
+> *Code and data for: Optimal nonequilibrium state preparation for bipartite
+> Gaussian entanglement*, Zenodo (2026),
+> [doi:10.5281/zenodo.25497915](https://doi.org/10.5281/zenodo.25497915).
+
+This DOI always resolves to the latest version. Each release also has its own
+DOI, listed on the Zenodo record; v1.0.0 is
+[10.5281/zenodo.25497916](https://doi.org/10.5281/zenodo.25497916).
+`CITATION.cff` has the same metadata ("Cite this repository" on GitHub).
 
 The code and data are licensed under the GNU General Public License v3.0; see
 `LICENSE`.

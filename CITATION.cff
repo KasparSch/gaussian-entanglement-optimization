@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite the paper and this archive."
 title: "Code and data for: Optimal nonequilibrium state preparation for bipartite Gaussian entanglement"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25497915
 license: GPL-3.0-only
 repository-code: "https://github.com/KasparSch/gaussian-entanglement-optimization"
 authors:
