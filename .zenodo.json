@@ -1,0 +1,36 @@
+{
+  "title": "Code and data for: Optimal nonequilibrium state preparation for bipartite Gaussian entanglement",
+  "upload_type": "software",
+  "description": "<p>Code and result archives for the paper <em>Optimal nonequilibrium state preparation for bipartite Gaussian entanglement</em>. The Python package <code>entopt</code> computes periodic trap and coupling modulations and measurement-based feedback gains that maximise the logarithmic negativity of two continuously measured, Coulomb-coupled levitated nanoparticles, for both the conditional and the unconditional state. The problems are transcribed by multiple shooting and solved with CasADi/IPOPT. Jupyter notebooks reproduce every data figure of the paper. The archives the published figures were drawn from are included, and the figures can be redrawn from them byte-identically. Each notebook also has a quick mode that reruns its study on a coarse grid.</p>",
+  "creators": [
+    {
+      "name": "Schmerling, Kaspar",
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    },
+    {
+      "name": "Winkler, Klemens",
+      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Faculty of Physics, University of Vienna, Boltzmanngasse 5, 1090 Vienna, Austria"
+    },
+    {
+      "name": "Delić, Uroš",
+      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Atominstitut, TU Wien, Stadionallee 2, 1020 Vienna, Austria"
+    },
+    {
+      "name": "Kugi, Andreas",
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    },
+    {
+      "name": "Deutschmann-Olek, Andreas",
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    }
+  ],
+  "keywords": [
+    "Gaussian entanglement",
+    "continuous measurement",
+    "feedback control",
+    "optimal control",
+    "levitated optomechanics"
+  ],
+  "license": "GPL-3.0-only",
+  "access_right": "open"
+}

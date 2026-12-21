@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Code and data for: Optimal nonequilibrium state preparation for bipartite Gaussian entanglement"
+type: software
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/KasparSch/gaussian-entanglement-optimization"
+authors:
+  - family-names: "Schmerling"
+    given-names: "Kaspar"
+    affiliation: "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Winkler"
+    given-names: "Klemens"
+    affiliation: "Vienna Center for Quantum Science and Technology (VCQ), Faculty of Physics, University of Vienna, Boltzmanngasse 5, 1090 Vienna, Austria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Delić"
+    given-names: "Uroš"
+    affiliation: "Vienna Center for Quantum Science and Technology (VCQ), Atominstitut, TU Wien, Stadionallee 2, 1020 Vienna, Austria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Kugi"
+    given-names: "Andreas"
+    affiliation: "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Deutschmann-Olek"
+    given-names: "Andreas"
+    affiliation: "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - Gaussian entanglement
+  - continuous measurement
+  - feedback control
+  - optimal control
+  - levitated optomechanics

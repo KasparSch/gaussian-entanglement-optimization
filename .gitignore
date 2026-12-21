@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+# output of quick reruns (QUICK = True)
+data/quick/
+figures/quick/
+# Lean build output
+.lake/
+lake-packages/

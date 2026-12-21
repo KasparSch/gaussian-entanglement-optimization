@@ -1,0 +1,14 @@
+Lean 4.37.0 (8ace68f13a4e75a6379035dc8cb6366221ca8c1d)
+mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Command: lake env lean -DwarningAsError=true AppendixBFormalization.lean
+Exit status: 0
+Source SHA-256: 10b7c8a74615b07f26534a1ca5eef26d5ed5d4f5fd16514b494ca0e791248dbb
+
+'AppendixB.frame_iff_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.traceCost_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.exists_measurable_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.GridConstant.finite_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.appendixB_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.CostExactness.averageMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.target_eq_negative_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixB.appendixB_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
