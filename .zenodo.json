@@ -5,23 +5,28 @@
   "creators": [
     {
       "name": "Schmerling, Kaspar",
-      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria",
+      "orcid": "0009-0003-0438-083X"
     },
     {
       "name": "Winkler, Klemens",
-      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Faculty of Physics, University of Vienna, Boltzmanngasse 5, 1090 Vienna, Austria"
+      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Faculty of Physics, University of Vienna, Boltzmanngasse 5, 1090 Vienna, Austria",
+      "orcid": "0000-0003-2443-7242"
     },
     {
       "name": "Delić, Uroš",
-      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Atominstitut, TU Wien, Stadionallee 2, 1020 Vienna, Austria"
+      "affiliation": "Vienna Center for Quantum Science and Technology (VCQ), Atominstitut, TU Wien, Stadionallee 2, 1020 Vienna, Austria",
+      "orcid": "0000-0002-1426-7289"
     },
     {
       "name": "Kugi, Andreas",
-      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria",
+      "orcid": "0000-0001-7995-1690"
     },
     {
       "name": "Deutschmann-Olek, Andreas",
-      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
+      "affiliation": "Automation and Control Institute (ACIN), TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria",
+      "orcid": "0000-0001-7602-9211"
     }
   ],
   "keywords": [
