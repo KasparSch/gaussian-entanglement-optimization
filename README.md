@@ -1,7 +1,5 @@
 # Optimal entanglement protocols for continuously measured oscillators
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25497915.svg)](https://doi.org/10.5281/zenodo.25497915)
-
 Code and data for the paper *Optimal nonequilibrium state preparation for
 bipartite Gaussian entanglement* by Kaspar Schmerling, Klemens Winkler, Uroš Delić,
 Andreas Kugi and Andreas Deutschmann-Olek (TU Wien and University of Vienna).
